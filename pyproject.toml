@@ -1,0 +1,8 @@
+[project]
+name = "github-crawler"
+version = "0.1.0"
+description = "Raw HTML GitHub search crawler with proxies"
+requires-python = ">=3.8"
+
+[tool.pytest.ini_options]
+addopts = "-q --disable-warnings"
